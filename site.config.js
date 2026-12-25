@@ -7,5 +7,5 @@
 window.SITE_CONFIG = {
   domain: "killerdinks.com",
   leagueName: "Killer Dinks",
-  email: "hello@killerdinks.com"
+  email: "marty@killerdinks.com"
 };
